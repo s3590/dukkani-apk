@@ -6,7 +6,10 @@
   "server": {
     "cleartext": false,
     "androidScheme": "https",
-    "allowNavigation": ["dukkani-app.onrender.com"]
+    "allowNavigation": [
+      "dukkani-app.onrender.com",
+      "my-bot-ehio.onrender.com"
+    ]
   },
   "android": {
     "allowMixedContent": false,
