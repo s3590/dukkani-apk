@@ -8,13 +8,14 @@
     "androidScheme": "https",
     "allowNavigation": [
       "dukkani-app.onrender.com",
-      "my-bot-ehio.onrender.com"
+      "my-bot-ehio.onrender.com",
+      "*.onrender.com"
     ]
   },
   "android": {
     "allowMixedContent": false,
     "captureInput": false,
-    "webContentsDebuggingEnabled": false,
+    "webContentsDebuggingEnabled": true,
     "minWebViewVersion": 83
   },
   "plugins": {
